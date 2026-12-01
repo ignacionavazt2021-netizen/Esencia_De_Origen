@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esencia de Origen | Sabor, Tradición y Magia</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio">
+      <span class="seal">✦</span>
+      <span>
+        ESENCIA DE ORIGEN
+        <small>Sabor, Tradición y Magia</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#preparacion">Preparación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="cart-btn" id="openCart">
+      🛒 Carrito <span id="count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">TRADICIÓN EN CADA SABOR</span>
+        <h1>
+          El auténtico sabor
+          <br>
+          <em>de nuestras raíces.</em>
+        </h1>
+        <p>
+          Descubre nuestras esencias para preparar costilla comiteca,
+          butifarra y chorizo. Una experiencia llena de sabor,
+          tradición y magia.
+        </p>
+        <a class="primary" href="#productos">Descubrir productos →</a>
+      </div>
+
+      <div class="hero-art">
+        <img
+          src="imagenes/costilla.png"
+          alt="Etiqueta Esencia de Origen Costilla Comiteca"
+        >
+      </div>
+    </section>
+
+    <section class="intro">
+      <span>✧ RECETAS CON IDENTIDAD ✧</span>
+      <h2>El secreto está en la esencia</h2>
+      <p>
+        Sabores que celebran nuestras tradiciones y convierten cada
+        preparación en un momento especial.
+      </p>
+    </section>
+
+    <section class="products wrap" id="productos">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">NUESTRA SELECCIÓN</span>
+          <h2>Conoce nuestros productos</h2>
+        </div>
+        <p>Elige tu esencia favorita y agrégala al carrito.</p>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section class="how" id="preparacion">
+      <div class="wrap">
+        <span class="eyebrow">FÁCIL DE PREPARAR</span>
+        <h2>Un toque de tradición en tu cocina</h2>
+
+        <div class="steps">
+          <article>
+            <b>01</b>
+            <h3>Prepara</h3>
+            <p>Elige la carne indicada para tu receta.</p>
+          </article>
+
+          <article>
+            <b>02</b>
+            <h3>Incorpora</h3>
+            <p>
+              Agrega la Esencia de Origen a 1 kg de carne y mezcla
+              uniformemente.
+            </p>
+          </article>
+
+          <article>
+            <b>03</b>
+            <h3>Deja reposar</h3>
+            <p>
+              Refrigera de 10 a 15 minutos o úsala al instante,
+              según las instrucciones.
+            </p>
+          </article>
+
+          <article>
+            <b>04</b>
+            <h3>Cocina</h3>
+            <p>Cocina a fuego medio según la preparación elegida.</p>
+          </article>
+        </div>
+
+        <p class="hint">
+          Consulta las instrucciones completas de cada producto en su tarjeta.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contacto">
+      <span class="eyebrow">ESTAMOS PARA AYUDARTE</span>
+      <h2>Conecta con el origen</h2>
+      <p>¿Tienes preguntas sobre nuestras esencias? Contáctanos.</p>
+
+      <div class="contact-grid">
+        <a href="tel:+529617474335">
+          ☎ <strong>961 747 4335</strong>
+        </a>
+        <a href="mailto:eseciadeorigen.mx@gmail.com">
+          ✉ <strong>eseciadeorigen.mx@gmail.com</strong>
+        </a>
+        <div>
+          ⓕ <strong>Facebook: Esencia de Origen</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>ESENCIA DE ORIGEN</strong>
+    <span>Sabor, Tradición y Magia</span>
+    <small>© 2026 Esencia de Origen</small>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside
+    class="drawer"
+    id="drawer"
+    aria-label="Carrito de compras"
+    aria-hidden="true"
+  >
+    <div class="drawer-head">
+      <h2>Tu carrito</h2>
+      <button id="closeCart" aria-label="Cerrar">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-bottom">
+      <div class="total">
+        <span>Total</span>
+        <strong id="total">$0 MXN</strong>
+      </div>
+      <button class="primary checkout" id="checkout">
+        Finalizar pedido
+      </button>
+    </div>
+  </aside>
+
+  <dialog id="recipeDialog">
+    <button class="close-modal" id="closeRecipe">✕</button>
+    <h2 id="recipeTitle"></h2>
+    <img
+      id="recipeImg"
+      alt="Instrucciones de preparación"
+    >
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
